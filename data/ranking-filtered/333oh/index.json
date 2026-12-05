@@ -4,7 +4,7 @@
   "name": "3x3 One-Handed",
   "format": "time",
   "official_average": "ao5",
-  "export_date": "2026-12-04T00:30:35Z",
+  "export_date": "2026-12-05T00:30:19Z",
   "world": {
     "all": "ranking/333oh.json",
     "gender": "ranking-filtered/333oh/world.json"
