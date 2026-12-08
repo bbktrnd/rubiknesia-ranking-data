@@ -4,7 +4,7 @@
   "name": "3x3 Multi-Blind",
   "format": "multi",
   "official_average": null,
-  "export_date": "2026-12-07T00:30:05Z",
+  "export_date": "2026-12-08T00:30:21Z",
   "world": {
     "all": "ranking/333mbf.json",
     "gender": "ranking-filtered/333mbf/world.json"
@@ -77,6 +77,7 @@
     "mx": "ranking-filtered/333mbf/countries/mx.json",
     "my": "ranking-filtered/333mbf/countries/my.json",
     "ng": "ranking-filtered/333mbf/countries/ng.json",
+    "ni": "ranking-filtered/333mbf/countries/ni.json",
     "nl": "ranking-filtered/333mbf/countries/nl.json",
     "no": "ranking-filtered/333mbf/countries/no.json",
     "np": "ranking-filtered/333mbf/countries/np.json",

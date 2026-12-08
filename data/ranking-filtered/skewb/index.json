@@ -4,7 +4,7 @@
   "name": "Skewb",
   "format": "time",
   "official_average": "ao5",
-  "export_date": "2026-12-07T00:30:05Z",
+  "export_date": "2026-12-08T00:30:21Z",
   "world": {
     "all": "ranking/skewb.json",
     "gender": "ranking-filtered/skewb/world.json"
