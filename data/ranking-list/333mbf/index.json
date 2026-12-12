@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "event": "333mbf",
-  "export_date": "2026-12-11T00:42:00Z",
+  "export_date": "2026-12-12T00:30:05Z",
   "single": "ranking-list/333mbf/single/index.json",
   "average": "ranking-list/333mbf/average/index.json"
 }

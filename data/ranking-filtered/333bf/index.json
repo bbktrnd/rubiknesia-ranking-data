@@ -4,7 +4,7 @@
   "name": "3x3 Blindfolded",
   "format": "time",
   "official_average": "mo3",
-  "export_date": "2026-12-11T00:42:00Z",
+  "export_date": "2026-12-12T00:30:05Z",
   "world": {
     "all": "ranking/333bf.json",
     "gender": "ranking-filtered/333bf/world.json"
