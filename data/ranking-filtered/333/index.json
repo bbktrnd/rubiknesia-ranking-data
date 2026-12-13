@@ -4,7 +4,7 @@
   "name": "3x3 Cube",
   "format": "time",
   "official_average": "ao5",
-  "export_date": "2026-12-12T00:30:05Z",
+  "export_date": "2026-12-13T00:30:19Z",
   "world": {
     "all": "ranking/333.json",
     "gender": "ranking-filtered/333/world.json"
@@ -165,6 +165,7 @@
     "tg": "ranking-filtered/333/countries/tg.json",
     "th": "ranking-filtered/333/countries/th.json",
     "tj": "ranking-filtered/333/countries/tj.json",
+    "tl": "ranking-filtered/333/countries/tl.json",
     "tm": "ranking-filtered/333/countries/tm.json",
     "tn": "ranking-filtered/333/countries/tn.json",
     "to": "ranking-filtered/333/countries/to.json",
