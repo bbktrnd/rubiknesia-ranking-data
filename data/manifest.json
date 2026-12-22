@@ -1,12 +1,12 @@
 {
   "project": "Rubiknesia Ranking Timer",
   "data_schema_version": 3,
-  "generated_at": "2026-12-21T10:53:23.849702+00:00",
-  "export_date": "2026-12-21T00:30:06Z",
+  "generated_at": "2026-12-22T10:29:28.902218+00:00",
+  "export_date": "2026-12-22T00:30:09Z",
   "export_version": "v2.0.2",
   "source": "World Cube Association",
   "source_url": "https://www.worldcubeassociation.org/export/results",
-  "attribution": "This information is based on competition results owned and maintained by the World Cube Association, published at https://worldcubeassociation.org/results as of 2026-12-21.",
+  "attribution": "This information is based on competition results owned and maintained by the World Cube Association, published at https://worldcubeassociation.org/results as of 2026-12-22.",
   "ranking_note": "World, continental and national simulations use WCA results export data. Gender filters are Rubiknesia simulations derived from public WCA competitor data. Practice results are not official WCA results.",
   "ranking_list_note": "Detailed ranking rows are sharded global lists. Compact membership indexes let the client retrieve nearby competitors for selected region and gender filters without duplicating the complete ranking.",
   "regions_file": "regions.json",
@@ -109,88 +109,88 @@
   "ranking": {
     "222": {
       "file": "ranking/222.json",
-      "single_count": 192226,
-      "average_count": 187173
+      "single_count": 192317,
+      "average_count": 187262
     },
     "333": {
       "file": "ranking/333.json",
-      "single_count": 293734,
-      "average_count": 288330
+      "single_count": 293851,
+      "average_count": 288445
     },
     "444": {
       "file": "ranking/444.json",
-      "single_count": 86319,
-      "average_count": 56270
+      "single_count": 86326,
+      "average_count": 56274
     },
     "555": {
       "file": "ranking/555.json",
-      "single_count": 42138,
-      "average_count": 27538
+      "single_count": 42141,
+      "average_count": 27540
     },
     "666": {
       "file": "ranking/666.json",
-      "single_count": 18080,
-      "average_count": 13276
+      "single_count": 18085,
+      "average_count": 13277
     },
     "777": {
       "file": "ranking/777.json",
-      "single_count": 14727,
-      "average_count": 10268
+      "single_count": 14734,
+      "average_count": 10269
     },
     "333oh": {
       "file": "ranking/333oh.json",
-      "single_count": 75963,
-      "average_count": 59295
+      "single_count": 75977,
+      "average_count": 59305
     },
     "333bf": {
       "file": "ranking/333bf.json",
-      "single_count": 12520,
-      "average_count": 3823
+      "single_count": 12522,
+      "average_count": 3825
     },
     "444bf": {
       "file": "ranking/444bf.json",
-      "single_count": 2240,
-      "average_count": 566
+      "single_count": 2244,
+      "average_count": 569
     },
     "555bf": {
       "file": "ranking/555bf.json",
-      "single_count": 1164,
+      "single_count": 1167,
       "average_count": 227
     },
     "333fm": {
       "file": "ranking/333fm.json",
-      "single_count": 12592,
-      "average_count": 6202
+      "single_count": 12597,
+      "average_count": 6203
     },
     "333mbf": {
       "file": "ranking/333mbf.json",
-      "single_count": 4388,
+      "single_count": 4389,
       "average_count": 0
     },
     "clock": {
       "file": "ranking/clock.json",
-      "single_count": 33720,
-      "average_count": 26218
+      "single_count": 33748,
+      "average_count": 26242
     },
     "minx": {
       "file": "ranking/minx.json",
-      "single_count": 35933,
-      "average_count": 21679
+      "single_count": 35939,
+      "average_count": 21682
     },
     "pyram": {
       "file": "ranking/pyram.json",
-      "single_count": 133023,
-      "average_count": 127947
+      "single_count": 133054,
+      "average_count": 127978
     },
     "skewb": {
       "file": "ranking/skewb.json",
-      "single_count": 75320,
-      "average_count": 72223
+      "single_count": 75337,
+      "average_count": 72240
     },
     "sq1": {
       "file": "ranking/sq1.json",
-      "single_count": 26127,
-      "average_count": 19783
+      "single_count": 26138,
+      "average_count": 19790
     },
     "333ft": {
       "file": "ranking/333ft.json",
@@ -275,7 +275,7 @@
       "index": "ranking-filtered/clock/index.json",
       "world_gender": "ranking-filtered/clock/world.json",
       "continent_count": 6,
-      "country_count": 133
+      "country_count": 134
     },
     "minx": {
       "index": "ranking-filtered/minx/index.json",
@@ -311,121 +311,121 @@
   "ranking_list": {
     "222": {
       "index": "ranking-list/222/index.json",
-      "single_count": 192226,
+      "single_count": 192317,
       "single_shards": 177,
-      "average_count": 187173,
+      "average_count": 187262,
       "average_shards": 178
     },
     "333": {
       "index": "ranking-list/333/index.json",
-      "single_count": 293734,
+      "single_count": 293851,
       "single_shards": 285,
-      "average_count": 288330,
+      "average_count": 288445,
       "average_shards": 282
     },
     "444": {
       "index": "ranking-list/444/index.json",
-      "single_count": 86319,
+      "single_count": 86326,
       "single_shards": 86,
-      "average_count": 56270,
+      "average_count": 56274,
       "average_shards": 57
     },
     "555": {
       "index": "ranking-list/555/index.json",
-      "single_count": 42138,
+      "single_count": 42141,
       "single_shards": 43,
-      "average_count": 27538,
+      "average_count": 27540,
       "average_shards": 28
     },
     "666": {
       "index": "ranking-list/666/index.json",
-      "single_count": 18080,
+      "single_count": 18085,
       "single_shards": 19,
-      "average_count": 13276,
+      "average_count": 13277,
       "average_shards": 14
     },
     "777": {
       "index": "ranking-list/777/index.json",
-      "single_count": 14727,
+      "single_count": 14734,
       "single_shards": 15,
-      "average_count": 10268,
+      "average_count": 10269,
       "average_shards": 11
     },
     "333oh": {
       "index": "ranking-list/333oh/index.json",
-      "single_count": 75963,
+      "single_count": 75977,
       "single_shards": 76,
-      "average_count": 59295,
+      "average_count": 59305,
       "average_shards": 59
     },
     "333bf": {
       "index": "ranking-list/333bf/index.json",
-      "single_count": 12520,
+      "single_count": 12522,
       "single_shards": 13,
-      "average_count": 3823,
+      "average_count": 3825,
       "average_shards": 4
     },
     "444bf": {
       "index": "ranking-list/444bf/index.json",
-      "single_count": 2240,
+      "single_count": 2244,
       "single_shards": 3,
-      "average_count": 566,
+      "average_count": 569,
       "average_shards": 1
     },
     "555bf": {
       "index": "ranking-list/555bf/index.json",
-      "single_count": 1164,
+      "single_count": 1167,
       "single_shards": 2,
       "average_count": 227,
       "average_shards": 1
     },
     "333fm": {
       "index": "ranking-list/333fm/index.json",
-      "single_count": 12592,
+      "single_count": 12597,
       "single_shards": 11,
-      "average_count": 6202,
+      "average_count": 6203,
       "average_shards": 6
     },
     "333mbf": {
       "index": "ranking-list/333mbf/index.json",
-      "single_count": 4388,
+      "single_count": 4389,
       "single_shards": 5,
       "average_count": 0,
       "average_shards": 0
     },
     "clock": {
       "index": "ranking-list/clock/index.json",
-      "single_count": 33720,
+      "single_count": 33748,
       "single_shards": 34,
-      "average_count": 26218,
+      "average_count": 26242,
       "average_shards": 27
     },
     "minx": {
       "index": "ranking-list/minx/index.json",
-      "single_count": 35933,
+      "single_count": 35939,
       "single_shards": 36,
-      "average_count": 21679,
+      "average_count": 21682,
       "average_shards": 22
     },
     "pyram": {
       "index": "ranking-list/pyram/index.json",
-      "single_count": 133023,
+      "single_count": 133054,
       "single_shards": 129,
-      "average_count": 127947,
+      "average_count": 127978,
       "average_shards": 125
     },
     "skewb": {
       "index": "ranking-list/skewb/index.json",
-      "single_count": 75320,
+      "single_count": 75337,
       "single_shards": 74,
-      "average_count": 72223,
+      "average_count": 72240,
       "average_shards": 72
     },
     "sq1": {
       "index": "ranking-list/sq1/index.json",
-      "single_count": 26127,
+      "single_count": 26138,
       "single_shards": 27,
-      "average_count": 19783,
+      "average_count": 19790,
       "average_shards": 20
     },
     "333ft": {
@@ -439,87 +439,87 @@
   "scrambles": {
     "222": {
       "index": "scrambles/222/index.json",
-      "source_total": 471060,
+      "source_total": 471235,
       "available": 5000
     },
     "333": {
       "index": "scrambles/333/index.json",
-      "source_total": 775061,
+      "source_total": 775362,
       "available": 5000
     },
     "444": {
       "index": "scrambles/444/index.json",
-      "source_total": 302532,
+      "source_total": 302567,
       "available": 5000
     },
     "555": {
       "index": "scrambles/555/index.json",
-      "source_total": 179603,
+      "source_total": 179624,
       "available": 5000
     },
     "666": {
       "index": "scrambles/666/index.json",
-      "source_total": 69872,
+      "source_total": 69892,
       "available": 5000
     },
     "777": {
       "index": "scrambles/777/index.json",
-      "source_total": 65156,
+      "source_total": 65186,
       "available": 5000
     },
     "333oh": {
       "index": "scrambles/333oh/index.json",
-      "source_total": 264734,
+      "source_total": 264797,
       "available": 5000
     },
     "333bf": {
       "index": "scrambles/333bf/index.json",
-      "source_total": 108947,
+      "source_total": 109052,
       "available": 5000
     },
     "444bf": {
       "index": "scrambles/444bf/index.json",
-      "source_total": 20054,
+      "source_total": 20069,
       "available": 5000
     },
     "555bf": {
       "index": "scrambles/555bf/index.json",
-      "source_total": 16098,
+      "source_total": 16113,
       "available": 5000
     },
     "333fm": {
       "index": "scrambles/333fm/index.json",
-      "source_total": 9110,
+      "source_total": 9117,
       "available": 5000
     },
     "333mbf": {
       "index": "scrambles/333mbf/index.json",
-      "source_total": 5866,
+      "source_total": 5871,
       "available": 5000
     },
     "clock": {
       "index": "scrambles/clock/index.json",
-      "source_total": 154752,
+      "source_total": 154850,
       "available": 5000
     },
     "minx": {
       "index": "scrambles/minx/index.json",
-      "source_total": 152213,
+      "source_total": 152269,
       "available": 5000
     },
     "pyram": {
       "index": "scrambles/pyram/index.json",
-      "source_total": 338071,
+      "source_total": 338225,
       "available": 5000
     },
     "skewb": {
       "index": "scrambles/skewb/index.json",
-      "source_total": 243573,
+      "source_total": 243685,
       "available": 5000
     },
     "sq1": {
       "index": "scrambles/sq1/index.json",
-      "source_total": 136580,
+      "source_total": 136622,
       "available": 5000
     },
     "333ft": {
