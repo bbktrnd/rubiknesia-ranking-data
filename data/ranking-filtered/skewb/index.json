@@ -4,7 +4,7 @@
   "name": "Skewb",
   "format": "time",
   "official_average": "ao5",
-  "export_date": "2026-12-26T00:30:21Z",
+  "export_date": "2026-12-27T00:30:19Z",
   "world": {
     "all": "ranking/skewb.json",
     "gender": "ranking-filtered/skewb/world.json"
@@ -140,6 +140,7 @@
     "rs": "ranking-filtered/skewb/countries/rs.json",
     "ru": "ranking-filtered/skewb/countries/ru.json",
     "sa": "ranking-filtered/skewb/countries/sa.json",
+    "sd": "ranking-filtered/skewb/countries/sd.json",
     "se": "ranking-filtered/skewb/countries/se.json",
     "sg": "ranking-filtered/skewb/countries/sg.json",
     "si": "ranking-filtered/skewb/countries/si.json",
