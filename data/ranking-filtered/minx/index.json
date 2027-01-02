@@ -4,7 +4,7 @@
   "name": "Megaminx",
   "format": "time",
   "official_average": "ao5",
-  "export_date": "2027-01-01T00:30:38Z",
+  "export_date": "2027-01-02T00:30:26Z",
   "world": {
     "all": "ranking/minx.json",
     "gender": "ranking-filtered/minx/world.json"
